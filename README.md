@@ -71,45 +71,17 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "flight_query": "string",
-  "origin": "string",
-  "origin_hub": "string",
-  "destination": "string",
-  "destination_hub": "string",
-  "date": "2026-01-01T12:00:00Z",
-  "url": "https://example.com/...",
+  "flight_query": "Emirates",
+  "origin": "Islamabad",
+  "origin_hub": "ISB",
+  "destination": "Dubai",
+  "destination_hub": "DXB",
+  "date": "2026-12-16",
+  "url": "https://www.google.com/travel/flights?q=Emirates+flights+to+DXB+from+ISB+2026-12-16&hl=en&gl=us&curr=USD",
   "total_matched": 0,
-  "message": "string",
-  "flight_details": {},
-  "matched_flights": [
-    {
-      "airline": "string",
-      "price": "string",
-      "departure_airport": "string",
-      "departure_iata": "string",
-      "departure_time": "string",
-      "departure_date": "2026-01-01T12:00:00Z",
-      "arrival_airport": "string",
-      "arrival_iata": "string",
-      "arrival_time": "string",
-      "arrival_date": "2026-01-01T12:00:00Z",
-      "duration": "string",
-      "stops": "string",
-      "layovers": [
-        "string"
-      ],
-      "delay": "string",
-      "emissions": "string",
-      "summary": "string",
-      "booking_contact": {
-        "airline": "string",
-        "official_website": "https://example.com/...",
-        "booking_url": "https://example.com/...",
-        "customer_support": "string"
-      }
-    }
-  ],
-  "error": "string",
+  "flight_details": null,
+  "matched_flights": [],
+  "message": "There are no available flights for 2026-12-16.",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
@@ -154,43 +126,89 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "origin": "string",
-  "origin_hub": "string",
-  "destination": "string",
-  "destination_hub": "string",
-  "date": "2026-01-01T12:00:00Z",
-  "url": "https://example.com/...",
-  "total_flights": 0,
-  "message": "string",
+  "origin": "Islamabad",
+  "origin_hub": "ISB",
+  "destination": "Dubai",
+  "destination_hub": "DXB",
+  "date": "2026-12-16",
+  "url": "https://www.google.com/travel/flights?q=Flights+to+DXB+from+ISB+2026-12-16&hl=en&gl=us&curr=USD",
+  "total_flights": 5,
   "flights": [
     {
-      "airline": "string",
-      "price": "string",
-      "departure_airport": "string",
-      "departure_iata": "string",
-      "departure_time": "string",
-      "departure_date": "2026-01-01T12:00:00Z",
-      "arrival_airport": "string",
-      "arrival_iata": "string",
-      "arrival_time": "string",
-      "arrival_date": "2026-01-01T12:00:00Z",
-      "duration": "string",
-      "stops": "string",
-      "layovers": [
-        "string"
-      ],
-      "delay": "string",
-      "emissions": "string",
-      "summary": "string",
+      "summary": "From 411 US dollars round trip total. Nonstop flight with Airblue. Leaves Islamabad International Airport at 12:40 AM on Wednesday, December 16 and arrives at Dubai International Airport at 3:25 AM on Wednesday, December 16. Total duration 3 hr 45 min.",
+      "price": "411 US dollars",
+      "stops": "Nonstop",
+      "airline": "Airblue",
+      "departure_airport": "Islamabad International Airport",
+      "departure_time": "12:40 AM",
+      "departure_date": "Wednesday, December 16",
+      "arrival_airport": "Dubai International Airport",
+      "arrival_time": "3:25 AM",
+      "arrival_date": "Wednesday, December 16",
+      "duration": "3 hr 45 min",
+      "delay": "On time",
+      "layovers": [],
+      "emissions": "159 kilograms. -27% emissions",
+      "departure_iata": "ISB",
+      "arrival_iata": "DXB",
       "booking_contact": {
-        "airline": "string",
-        "official_website": "https://example.com/...",
-        "booking_url": "https://example.com/...",
-        "customer_support": "string"
+        "airline": "Airblue",
+        "official_website": "https://www.airblue.com",
+        "booking_url": "https://www.airblue.com/bookings",
+        "customer_support": "+92 (51) 111-247-258"
+      }
+    },
+    {
+      "summary": "From 416 US dollars round trip total. Nonstop flight with Air Sial. Leaves Islamabad International Airport at 12:10 PM on Wednesday, December 16 and arrives at Dubai International Airport at 2:55 PM on Wednesday, December 16. Total duration 3 hr 45 min.",
+      "price": "416 US dollars",
+      "stops": "Nonstop",
+      "airline": "Air Sial",
+      "departure_airport": "Islamabad International Airport",
+      "departure_time": "12:10 PM",
+      "departure_date": "Wednesday, December 16",
+      "arrival_airport": "Dubai International Airport",
+      "arrival_time": "2:55 PM",
+      "arrival_date": "Wednesday, December 16",
+      "duration": "3 hr 45 min",
+      "delay": "On time",
+      "layovers": [],
+      "emissions": "203 kilograms. -7% emissions",
+      "departure_iata": "ISB",
+      "arrival_iata": "DXB",
+      "booking_contact": {
+        "airline": "Air Sial",
+        "official_website": "https://www.airsial.com",
+        "booking_url": "https://www.airsial.com",
+        "customer_support": "+92 (21) 111-247-742"
+      }
+    },
+    {
+      "summary": "From 696 US dollars round trip total. 1 stop flight with SalamAir and Oman Air. Leaves Islamabad International Airport at 4:05 AM on Wednesday, December 16 and arrives at Dubai International Airport at 10:00 AM on Wednesday, December 16. Total duration 6 hr 55 min.  Layover (1 of 1) is a 2 hr 30 min layover at Muscat International Airport in Muscat.",
+      "price": "696 US dollars",
+      "stops": "1 stop",
+      "airline": "SalamAir and Oman Air",
+      "departure_airport": "Islamabad International Airport",
+      "departure_time": "4:05 AM",
+      "departure_date": "Wednesday, December 16",
+      "arrival_airport": "Dubai International Airport",
+      "arrival_time": "10:00 AM",
+      "arrival_date": "Wednesday, December 16",
+      "duration": "6 hr 55 min",
+      "delay": "On time",
+      "layovers": [
+        "2 hr 30 min layover at Muscat International Airport in Muscat"
+      ],
+      "emissions": "219 kilograms. Average emissions",
+      "departure_iata": "ISB",
+      "arrival_iata": "DXB",
+      "booking_contact": {
+        "airline": "SalamAir",
+        "official_website": "https://www.salamair.com",
+        "booking_url": "https://www.salamair.com",
+        "customer_support": "+968 2427 2222"
       }
     }
   ],
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
