@@ -1,8 +1,8 @@
 """Google Flights scraper API: Scrapy spider example.
 
 Runs DataGuru's Google Flights APIs and prints the JSON they return:
-  - Google Flights Details: $0.0022 per successful request ($2.20 per 1,000)
-  - Google Flights Search: $0.0012 per successful request ($1.20 per 1,000)
+  - Google Flights Details: $0.0063 per successful request ($6.30 per 1,000)
+  - Google Flights Search: $0.0039 per successful request ($3.90 per 1,000)
 
 Setup:
     pip install -r requirements.txt

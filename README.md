@@ -2,14 +2,14 @@
 
 Scrape Google Flights with a JSON API. This repo has working Python examples for DataGuru's Google Flights scraper APIs: Google Flights Details and Google Flights Search.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0012 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0039 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## Google Flights APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [Google Flights Details](#google-flights-details) | Get specific flight details, airline contacts, emissions, and layover schedules on Google Flights. | $0.0022 | [https://dataguru.cc/apis/google-flights-details/](https://dataguru.cc/apis/google-flights-details/) |
-| [Google Flights Search](#google-flights-search) | Search flights between origin and destination on Google Flights with prices, airlines, schedules, and duration. | $0.0012 | [https://dataguru.cc/apis/google-flights-search/](https://dataguru.cc/apis/google-flights-search/) |
+| [Google Flights Details](#google-flights-details) | Get specific flight details, airline contacts, emissions, and layover schedules on Google Flights. | $0.0063 | [https://dataguru.cc/apis/google-flights-details/](https://dataguru.cc/apis/google-flights-details/) |
+| [Google Flights Search](#google-flights-search) | Search flights between origin and destination on Google Flights with prices, airlines, schedules, and duration. | $0.0039 | [https://dataguru.cc/apis/google-flights-search/](https://dataguru.cc/apis/google-flights-search/) |
 
 ## Quick start
 
@@ -44,7 +44,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Get specific flight details, airline contacts, emissions, and layover schedules on Google Flights.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/google-flights/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0063 per successful request ($6.30 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/google-flights-details/
 - Documentation: https://dataguru.cc/documentation/google-flights-details/
@@ -100,7 +100,7 @@ Values are type placeholders from the API's published schema, not real data.
 Search flights between origin and destination on Google Flights with prices, airlines, schedules, and duration.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/google-flights/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0039 per successful request ($3.90 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/google-flights-search/
 - Documentation: https://dataguru.cc/documentation/google-flights-search/
