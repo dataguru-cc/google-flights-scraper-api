@@ -45,7 +45,7 @@ Get specific flight details, airline contacts, emissions, and layover schedules 
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/google-flights/details`
 - Price: $0.0063 per successful request ($6.30 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/google-flights-details/
 - Documentation: https://dataguru.cc/documentation/google-flights-details/
 
@@ -101,7 +101,7 @@ Search flights between origin and destination on Google Flights with prices, air
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/google-flights/search`
 - Price: $0.0039 per successful request ($3.90 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/google-flights-search/
 - Documentation: https://dataguru.cc/documentation/google-flights-search/
 
